@@ -489,6 +489,13 @@
       "product_name": "Bike+",
       "amount": 6695.0,
       "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:41:09+00:00",
+      "competitor": "Peloton",
+      "product_name": "Bike+",
+      "amount": 6695.0,
+      "currency": "USD"
     }
   ],
   "https://www.onepeloton.com/shop/bike": [
@@ -977,6 +984,13 @@
     },
     {
       "ts": "2026-11-24T00:40:14+00:00",
+      "competitor": "Peloton",
+      "product_name": "Bike",
+      "amount": 6695.0,
+      "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:41:12+00:00",
       "competitor": "Peloton",
       "product_name": "Bike",
       "amount": 6695.0,
@@ -1473,6 +1487,13 @@
       "product_name": "Rower",
       "amount": 6695.0,
       "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:41:15+00:00",
+      "competitor": "Peloton",
+      "product_name": "Rower",
+      "amount": 6695.0,
+      "currency": "USD"
     }
   ],
   "https://www.onepeloton.com/shop/tread": [
@@ -1961,6 +1982,13 @@
     },
     {
       "ts": "2026-11-24T00:40:21+00:00",
+      "competitor": "Peloton",
+      "product_name": "Treadmill",
+      "amount": 1995.0,
+      "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:41:19+00:00",
       "competitor": "Peloton",
       "product_name": "Treadmill",
       "amount": 1995.0,
@@ -2457,6 +2485,13 @@
       "product_name": "Treadmill Plus",
       "amount": 1995.0,
       "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:41:22+00:00",
+      "competitor": "Peloton",
+      "product_name": "Treadmill Plus",
+      "amount": 1995.0,
+      "currency": "USD"
     }
   ],
   "https://hydrow.com/products/rowers/hydrow-rower/": [
@@ -2938,6 +2973,13 @@
     },
     {
       "ts": "2026-11-24T00:40:25+00:00",
+      "competitor": "Hydrow",
+      "product_name": "Hydrow Origin Rower",
+      "amount": 1745.0,
+      "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:41:24+00:00",
       "competitor": "Hydrow",
       "product_name": "Hydrow Origin Rower",
       "amount": 1745.0,
@@ -3427,6 +3469,13 @@
       "product_name": "Hydrow Wave Rower",
       "amount": 1895.0,
       "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:41:27+00:00",
+      "competitor": "Hydrow",
+      "product_name": "Hydrow Wave Rower",
+      "amount": 1895.0,
+      "currency": "USD"
     }
   ],
   "https://hydrow.com/products/rowers/hydrow-arc-rower/": [
@@ -3901,6 +3950,13 @@
     },
     {
       "ts": "2026-11-24T00:40:35+00:00",
+      "competitor": "Hydrow",
+      "product_name": "Hydrow Arc Rower",
+      "amount": 2195.0,
+      "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:41:31+00:00",
       "competitor": "Hydrow",
       "product_name": "Hydrow Arc Rower",
       "amount": 2195.0,
@@ -4397,6 +4453,13 @@
       "product_name": "Ergatta Rower",
       "amount": 1899.0,
       "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:41:31+00:00",
+      "competitor": "Ergatta",
+      "product_name": "Ergatta Rower",
+      "amount": 1899.0,
+      "currency": "USD"
     }
   ],
   "https://ergatta.com/products/ergatta-lite": [
@@ -4885,6 +4948,13 @@
     },
     {
       "ts": "2026-11-24T00:40:38+00:00",
+      "competitor": "Ergatta",
+      "product_name": "Ergatta Lite Rower",
+      "amount": 1299.0,
+      "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:41:34+00:00",
       "competitor": "Ergatta",
       "product_name": "Ergatta Lite Rower",
       "amount": 1299.0,
@@ -9023,6 +9093,13 @@
       "product_name": "Row-s Rower",
       "amount": 1799.99,
       "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:50:19+00:00",
+      "competitor": "Echelon",
+      "product_name": "Row-s Rower",
+      "amount": 1199.99,
+      "currency": "USD"
     }
   ],
   "https://echelonfit.ca/products/stride-6": [
@@ -9497,6 +9574,13 @@
     },
     {
       "ts": "2026-11-24T00:49:19+00:00",
+      "competitor": "Echelon",
+      "product_name": "Stride-6 Treadmill",
+      "amount": 1879.99,
+      "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:50:23+00:00",
       "competitor": "Echelon",
       "product_name": "Stride-6 Treadmill",
       "amount": 1879.99,
@@ -9979,6 +10063,13 @@
       "product_name": "Stride-6s-10 Treadmill",
       "amount": 2689.99,
       "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:50:26+00:00",
+      "competitor": "Echelon",
+      "product_name": "Stride-6s-10 Treadmill",
+      "amount": 1979.99,
+      "currency": "USD"
     }
   ],
   "https://echelonfit.ca/products/stride-8s": [
@@ -10457,6 +10548,13 @@
       "product_name": "Stride-8s Treadmill",
       "amount": 3359.99,
       "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:50:29+00:00",
+      "competitor": "Echelon",
+      "product_name": "Stride-8s Treadmill",
+      "amount": 3199.99,
+      "currency": "USD"
     }
   ],
   "https://echelonfit.ca/products/echelon-smart-connect-bike-ex3-indoor-cycling-fitness-bike": [
@@ -10931,6 +11029,13 @@
     },
     {
       "ts": "2026-11-24T00:49:27+00:00",
+      "competitor": "Echelon",
+      "product_name": "Connect EX-3 Bike",
+      "amount": 499.99,
+      "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:50:32+00:00",
       "competitor": "Echelon",
       "product_name": "Connect EX-3 Bike",
       "amount": 499.99,
@@ -11413,6 +11518,13 @@
       "product_name": "Connect EX-5 ( ECH01-EX5 ) Bike",
       "amount": 969.99,
       "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:50:36+00:00",
+      "competitor": "Echelon",
+      "product_name": "Connect EX-5 ( ECH01-EX5 ) Bike",
+      "amount": 969.99,
+      "currency": "USD"
     }
   ],
   "https://echelonfit.ca/products/echelon-connect-bike-ex-5s-22": [
@@ -11890,6 +12002,13 @@
       "competitor": "Echelon",
       "product_name": "Connect EX-5s-22 Bike",
       "amount": 1749.99,
+      "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:50:39+00:00",
+      "competitor": "Echelon",
+      "product_name": "Connect EX-5s-22 Bike",
+      "amount": 1299.99,
       "currency": "USD"
     }
   ],
@@ -12369,6 +12488,13 @@
       "product_name": "Connect EX-30-RCX Bike",
       "amount": 449.99,
       "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:50:42+00:00",
+      "competitor": "Echelon",
+      "product_name": "Connect EX-30-RCX Bike",
+      "amount": 449.99,
+      "currency": "USD"
     }
   ],
   "https://echelonfit.ca/products/echelon-connect-sport": [
@@ -12843,6 +12969,13 @@
     },
     {
       "ts": "2026-11-24T00:49:40+00:00",
+      "competitor": "Echelon",
+      "product_name": "Connect Sport Bike",
+      "amount": 16899.0,
+      "currency": "USD"
+    },
+    {
+      "ts": "2026-12-01T03:50:46+00:00",
       "competitor": "Echelon",
       "product_name": "Connect Sport Bike",
       "amount": 16899.0,
